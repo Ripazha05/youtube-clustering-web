@@ -1,6 +1,6 @@
 # YT Cluster Studio — Pengelompokan Channel YouTube Global (K-Means Clustering)
 
-Aplikasi web interaktif berbasis **Streamlit** dengan desain *YT Cluster Studio* (tema gelap aksen crimson & emerald, navigasi tab atas) untuk proyek UAS Pembelajaran Machine Learning:
+Dashboard interaktif untuk mengelompokkan channel YouTube terbesar di dunia berdasarkan performa dan aktivitas menggunakan algoritma K-Means Clustering pada dataset Global YouTube Statistics 2023. Proyek UAS Pembelajaran Machine Learning oleh Rifa Aulia Musyafa, Politeknik Caltex Riau.
 
 - **Penulis:** Rifa Aulia Musyafa (NIM `2455301168`, Kelas `3 TI E`)
 - **Institusi:** Politeknik Caltex Riau
